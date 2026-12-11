@@ -1,0 +1,7 @@
+
+chromadb
+groq
+python-dotenv
+pytest
+numpy
+

@@ -1,0 +1,19 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# ChromaDB database
+chroma_db/
+
+# Test results
+results/
+
+# IDE
+.vscode/
